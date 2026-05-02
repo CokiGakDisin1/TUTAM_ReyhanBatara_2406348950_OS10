@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-kalceria-yellow: #facc15;
+  --color-kalceria-pink: #d946ef;
+  --color-kalceria-purple: #9333ea;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: #ffffff;
+    --foreground: #000000;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background: #0f1115;
+      --foreground: #ffffff;
+    }
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+  }
+}
